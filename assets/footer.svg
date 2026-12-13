@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="70" viewBox="0 0 900 70" role="img" aria-label="End of transmission">
+<defs>
+<style>
+text{font-family:'JetBrains Mono','Fira Code','Cascadia Code',Consolas,Menlo,'DejaVu Sans Mono','Courier New',monospace;}
+.run{animation:run 3.4s linear infinite;}
+.runr{animation:runr 3.4s linear infinite;}
+@keyframes run{from{transform:translateX(0)}to{transform:translateX(260.0px)}}
+@keyframes runr{from{transform:translateX(0)}to{transform:translateX(-260.0px)}}
+.flk{animation:flk 3s steps(1,end) infinite;}
+@keyframes flk{0%{opacity:1}80%{opacity:.3}82%{opacity:1}86%{opacity:.5}88%{opacity:1}}
+.blink{animation:blink 1s steps(1,end) infinite;}
+@keyframes blink{50%{opacity:0}}
+</style>
+<linearGradient id="fadeL" x1="0" x2="1"><stop offset="0" stop-color="#00ff41" stop-opacity="0"/><stop offset="1" stop-color="#00ff41" stop-opacity=".6"/></linearGradient>
+<linearGradient id="fadeR" x1="0" x2="1"><stop offset="0" stop-color="#00ff41" stop-opacity=".6"/><stop offset="1" stop-color="#00ff41" stop-opacity="0"/></linearGradient>
+<filter id="glow" x="-50%" y="-200%" width="200%" height="500%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="20" y="28" width="260.0" height="1.5" fill="url(#fadeL)"/>
+<rect x="620.0" y="28" width="260.0" height="1.5" fill="url(#fadeR)"/>
+<circle class="run" cx="20" cy="28.7" r="3" fill="#d6ffe0" filter="url(#glow)"/>
+<circle class="runr" cx="880" cy="28.7" r="3" fill="#d6ffe0" filter="url(#glow)"/>
+<text class="flk" x="450.0" y="34" font-size="16" font-weight="700" fill="#00ff41" text-anchor="middle" filter="url(#glow)">[ END OF TRANSMISSION ]</text>
+<text x="450.0" y="58" font-size="12" fill="#0f9d3a" text-anchor="middle">// stay curious · stay secure //<tspan class="blink" fill="#00ff41"> _</tspan></text>
+</svg>
