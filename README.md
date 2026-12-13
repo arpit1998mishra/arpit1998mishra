@@ -14,6 +14,23 @@
   <img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami, skills scan and contact links" />
 </p>
 
+<h3 align="center"><code>&gt; ./run --demo tallyhour</code></h3>
+
+<p align="center">
+  <a href="https://hr.arpitmishra.online"><img src="./assets/tallyhour-preview.png" width="100%" alt="Tallyhour HR, time and payroll dashboard. Click to open the live demo." /></a>
+</p>
+
+<p align="center">
+  <b>Tallyhour</b>: HR, time &amp; payroll software I designed and built.<br/>
+  Employee records · attendance &amp; overtime rules · leave · payroll &amp; payslips · policies · news &amp; events
+</p>
+
+<p align="center">
+  <a href="https://hr.arpitmishra.online"><img src="https://img.shields.io/badge/%E2%96%B6_LIVE_DEMO-hr.arpitmishra.online-00ff41?style=for-the-badge&labelColor=0d1117" alt="Open the Tallyhour live demo" /></a>
+</p>
+
+<p align="center"><sub>Sample data only. Everything you try stays in your own browser.</sub></p>
+
 <h3 align="center"><code>&gt; tail -f contribution_trace.log</code></h3>
 
 <p align="center">
