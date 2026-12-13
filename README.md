@@ -31,6 +31,23 @@
 
 <p align="center"><sub>Sample data only. Everything you try stays in your own browser.</sub></p>
 
+<h3 align="center"><code>&gt; ./run --demo quaymark</code></h3>
+
+<p align="center">
+  <a href="https://wms.arpitmishra.online"><img src="./assets/quaymark-preview.png" width="100%" alt="Quaymark warehouse, logistics and landed-cost dashboard. Click to open the live demo." /></a>
+</p>
+
+<p align="center">
+  <b>Quaymark</b>: warehouse, logistics &amp; landed-cost software I designed and built.<br/>
+  Stock by lot across warehouses &amp; branches · import/export documents &amp; charges · port free-time tracker · landed cost &amp; selling price · purchase reminders · CEO report
+</p>
+
+<p align="center">
+  <a href="https://wms.arpitmishra.online"><img src="https://img.shields.io/badge/%E2%96%B6_LIVE_DEMO-wms.arpitmishra.online-00ff41?style=for-the-badge&labelColor=0d1117" alt="Open the Quaymark live demo" /></a>
+</p>
+
+<p align="center"><sub>Sample data only. Everything you try stays in your own browser.</sub></p>
+
 <h3 align="center"><code>&gt; tail -f contribution_trace.log</code></h3>
 
 <p align="center">
