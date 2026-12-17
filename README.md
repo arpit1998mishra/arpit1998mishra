@@ -48,6 +48,25 @@
 
 <p align="center"><sub>Sample data only. Everything you try stays in your own browser.</sub></p>
 
+<h3 align="center"><code>&gt; ./run --app officeforge</code></h3>
+
+<p align="center">
+  <a href="https://office.arpitmishra.online"><img src="./assets/officeforge-preview.png" width="100%" alt="OfficeForge Suite spreadsheet studio with a sales table and chart. Click to open the app." /></a>
+</p>
+
+<p align="center">
+  <b>OfficeForge Suite</b>: a free office suite I designed and built, for the browser and the desktop.<br/>
+  Excel-style spreadsheets with formulas, pivot tables &amp; charts · PDF editor to merge, split, sign &amp; redact · file converters · desktop app for Windows, macOS &amp; Linux
+</p>
+
+<p align="center">
+  <a href="https://office.arpitmishra.online"><img src="https://img.shields.io/badge/%E2%96%B6_USE_ONLINE-office.arpitmishra.online-00ff41?style=for-the-badge&labelColor=0d1117" alt="Open OfficeForge Suite online" /></a>
+  <a href="https://office.arpitmishra.online/download"><img src="https://img.shields.io/badge/%E2%AC%87_DESKTOP_APP-download-00ff41?style=for-the-badge&labelColor=0d1117" alt="Download the OfficeForge desktop app" /></a>
+  <a href="https://github.com/arpit1998mishra/officeforge-suite"><img src="https://img.shields.io/badge/%3E__SOURCE-officeforge--suite-00ff41?style=for-the-badge&labelColor=0d1117" alt="OfficeForge Suite source code" /></a>
+</p>
+
+<p align="center"><sub>Your files stay on your own device.</sub></p>
+
 <h3 align="center"><code>&gt; tail -f contribution_trace.log</code></h3>
 
 <p align="center">
