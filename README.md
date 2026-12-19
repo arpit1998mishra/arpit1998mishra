@@ -91,7 +91,7 @@
 </p>
 
 <p align="center">
-  <b>AI chat assistant</b>: a multilingual website chatbot I built, running on Cloudflare Workers AI.<br/>
+  <b>AI chat assistant</b>: a multilingual website chatbot I designed and built.<br/>
   Replies in English · हिंदी · ગુજરાતી · മലയാളം · answers about services &amp; prices · collects leads and hands them to WhatsApp · voice input
 </p>
 
