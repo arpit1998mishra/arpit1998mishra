@@ -67,6 +67,40 @@
 
 <p align="center"><sub>Your files stay on your own device.</sub></p>
 
+<h3 align="center"><code>&gt; ./run --demo helpdesk</code></h3>
+
+<p align="center">
+  <a href="https://helpdesk.arpitmishra.online"><img src="./assets/helpdesk-preview.jpg" width="100%" alt="IT Issue Portal dashboard with tickets, assets and purchases. Click to open the live demo." /></a>
+</p>
+
+<p align="center">
+  <b>IT Issue Portal</b>: IT help desk &amp; asset management software I designed and built.<br/>
+  Tickets with photo of the error · IT dashboard &amp; solved count · hardware assets · software licences · IT purchases &amp; approvals · role-based access for staff, IT and CEO
+</p>
+
+<p align="center">
+  <a href="https://helpdesk.arpitmishra.online"><img src="https://img.shields.io/badge/%E2%96%B6_LIVE_DEMO-helpdesk.arpitmishra.online-00ff41?style=for-the-badge&labelColor=0d1117" alt="Open the IT Issue Portal live demo" /></a>
+</p>
+
+<p align="center"><sub>Sample data that resets every few hours. Pick a role and explore.</sub></p>
+
+<h3 align="center"><code>&gt; ./run --chat --lang en,hi,gu,ml</code></h3>
+
+<p align="center">
+  <a href="https://arpitmishra.online"><img src="./assets/chatbot-preview.jpg" width="100%" alt="AI chat assistant on arpitmishra.online replying in Hindi and Gujarati. Click to try it." /></a>
+</p>
+
+<p align="center">
+  <b>AI chat assistant</b>: a multilingual website chatbot I built, running on Cloudflare Workers AI.<br/>
+  Replies in English · हिंदी · ગુજરાતી · മലയാളം · answers about services &amp; prices · collects leads and hands them to WhatsApp · voice input
+</p>
+
+<p align="center">
+  <a href="https://arpitmishra.online"><img src="https://img.shields.io/badge/%E2%96%B6_TRY_THE_CHAT-arpitmishra.online-00ff41?style=for-the-badge&labelColor=0d1117" alt="Try the AI chat assistant on arpitmishra.online" /></a>
+</p>
+
+<p align="center"><sub>Tap "Chat with AI" at the bottom right of the website.</sub></p>
+
 <h3 align="center"><code>&gt; tail -f contribution_trace.log</code></h3>
 
 <p align="center">
