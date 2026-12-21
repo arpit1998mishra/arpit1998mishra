@@ -84,6 +84,23 @@
 
 <p align="center"><sub>Sample data that resets every few hours. Pick a role and explore.</sub></p>
 
+<h3 align="center"><code>&gt; ./run --demo motionforge</code></h3>
+
+<p align="center">
+  <a href="https://studio.arpitmishra.online"><img src="./assets/motionforge-preview.jpg" width="100%" alt="MotionForge Studio with a photo, 3D shapes, colour grading panel and video timeline. Click to open the live demo." /></a>
+</p>
+
+<p align="center">
+  <b>MotionForge Studio</b>: a photo editor, slideshow video maker &amp; 3D motion studio I designed and built.<br/>
+  Single-photo editing with professional filters · background remover &amp; changer · tone curves &amp; layer masks · keyframe animation · 3D camera, particles &amp; shaders · greeting templates · video export
+</p>
+
+<p align="center">
+  <a href="https://studio.arpitmishra.online"><img src="https://img.shields.io/badge/%E2%96%B6_LIVE_DEMO-studio.arpitmishra.online-00ff41?style=for-the-badge&labelColor=0d1117" alt="Open the MotionForge Studio live demo" /></a>
+</p>
+
+<p align="center"><sub>Runs in your browser. Your photos stay on your own device.</sub></p>
+
 <h3 align="center"><code>&gt; ./run --chat --lang en,hi,gu,ml</code></h3>
 
 <p align="center">
